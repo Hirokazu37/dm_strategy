@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+.env
+
+# データ（機密情報を除外）
+data/raw/*.csv
+data/processed/*.csv
+data/results/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/results/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# レポート（生成物）
+reports/*.png
+reports/*.pdf
+reports/*.html
